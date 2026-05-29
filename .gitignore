@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+roles.json
+src/state/seen.json
+PROFILE.md

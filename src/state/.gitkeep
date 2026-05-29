@@ -1,0 +1,1 @@
+# Keeps src/state/ in the repo. seen.json (gitignored) is created here at runtime.

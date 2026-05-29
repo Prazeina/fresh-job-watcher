@@ -1,0 +1,607 @@
+{
+  "filters": {
+    "keywords": [
+      "SDET",
+      "Software Development Engineer in Test",
+      "QA Engineer",
+      "Software Engineer in Test",
+      "Automation Engineer",
+      "Software QA Automation Engineer",
+      "QA Automation Engineer",
+      "Test Automation Engineer",
+      "AI Testing"
+    ],
+    "skills": [
+      "Cypress",
+      "Playwright",
+      "Selenium",
+      "Appium",
+      "Cucumber",
+      "Postman",
+      "REST",
+      "K6",
+      "LLM Evals",
+      "Ragas",
+      "Red Teaming",
+      "Hallucination",
+      "Prompt",
+      "LLM Safety",
+      "Python",
+      "JavaScript",
+      "Java",
+      "PostgreSQL",
+      "MySQL",
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "OpenTofu",
+      "Git",
+      "WCAG",
+      "Agile",
+      "Grafana",
+      "Datadog",
+      "Linux",
+      "BrowserStack",
+      "CI/CD",
+      "ISTQB"
+    ]
+  },
+  "companies": [
+    {
+      "name": "Twitch",
+      "ats": "greenhouse",
+      "token": "twitch"
+    },
+    {
+      "name": "Stripe",
+      "ats": "greenhouse",
+      "token": "stripe"
+    },
+    {
+      "name": "Coinbase",
+      "ats": "greenhouse",
+      "token": "coinbase"
+    },
+    {
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "token": "robinhood"
+    },
+    {
+      "name": "Airbnb",
+      "ats": "greenhouse",
+      "token": "airbnb"
+    },
+    {
+      "name": "Dropbox",
+      "ats": "greenhouse",
+      "token": "dropbox"
+    },
+    {
+      "name": "Pinterest",
+      "ats": "greenhouse",
+      "token": "pinterest"
+    },
+    {
+      "name": "Lyft",
+      "ats": "greenhouse",
+      "token": "lyft"
+    },
+    {
+      "name": "Instacart",
+      "ats": "greenhouse",
+      "token": "instacart"
+    },
+    {
+      "name": "Databricks",
+      "ats": "greenhouse",
+      "token": "databricks"
+    },
+    {
+      "name": "Figma",
+      "ats": "greenhouse",
+      "token": "figma"
+    },
+    {
+      "name": "Airtable",
+      "ats": "greenhouse",
+      "token": "airtable"
+    },
+    {
+      "name": "Gusto",
+      "ats": "greenhouse",
+      "token": "gusto"
+    },
+    {
+      "name": "Brex",
+      "ats": "greenhouse",
+      "token": "brex"
+    },
+    {
+      "name": "Asana",
+      "ats": "greenhouse",
+      "token": "asana"
+    },
+    {
+      "name": "Mongodb",
+      "ats": "greenhouse",
+      "token": "mongodb"
+    },
+    {
+      "name": "Datadog",
+      "ats": "greenhouse",
+      "token": "datadog"
+    },
+    {
+      "name": "Cloudflare",
+      "ats": "greenhouse",
+      "token": "cloudflare"
+    },
+    {
+      "name": "Twilio",
+      "ats": "greenhouse",
+      "token": "twilio"
+    },
+    {
+      "name": "Okta",
+      "ats": "greenhouse",
+      "token": "okta"
+    },
+    {
+      "name": "Samsara",
+      "ats": "greenhouse",
+      "token": "samsara"
+    },
+    {
+      "name": "Affirm",
+      "ats": "greenhouse",
+      "token": "affirm"
+    },
+    {
+      "name": "Chime",
+      "ats": "greenhouse",
+      "token": "chime"
+    },
+    {
+      "name": "Sofi",
+      "ats": "greenhouse",
+      "token": "sofi"
+    },
+    {
+      "name": "Discord",
+      "ats": "greenhouse",
+      "token": "discord"
+    },
+    {
+      "name": "Reddit",
+      "ats": "greenhouse",
+      "token": "reddit"
+    },
+    {
+      "name": "Nextdoor",
+      "ats": "greenhouse",
+      "token": "nextdoor"
+    },
+    {
+      "name": "Anthropic",
+      "ats": "greenhouse",
+      "token": "anthropic"
+    },
+    {
+      "name": "Gemini",
+      "ats": "greenhouse",
+      "token": "gemini"
+    },
+    {
+      "name": "Flexport",
+      "ats": "greenhouse",
+      "token": "flexport"
+    },
+    {
+      "name": "Faire",
+      "ats": "greenhouse",
+      "token": "faire"
+    },
+    {
+      "name": "Attentive",
+      "ats": "greenhouse",
+      "token": "attentive"
+    },
+    {
+      "name": "Amplitude",
+      "ats": "greenhouse",
+      "token": "amplitude"
+    },
+    {
+      "name": "Webflow",
+      "ats": "greenhouse",
+      "token": "webflow"
+    },
+    {
+      "name": "Calendly",
+      "ats": "greenhouse",
+      "token": "calendly"
+    },
+    {
+      "name": "Duolingo",
+      "ats": "greenhouse",
+      "token": "duolingo"
+    },
+    {
+      "name": "Coursera",
+      "ats": "greenhouse",
+      "token": "coursera"
+    },
+    {
+      "name": "Postman",
+      "ats": "greenhouse",
+      "token": "postman"
+    },
+    {
+      "name": "Pagerduty",
+      "ats": "greenhouse",
+      "token": "pagerduty"
+    },
+    {
+      "name": "Gitlab",
+      "ats": "greenhouse",
+      "token": "gitlab"
+    },
+    {
+      "name": "Elastic",
+      "ats": "greenhouse",
+      "token": "elastic"
+    },
+    {
+      "name": "Newrelic",
+      "ats": "greenhouse",
+      "token": "newrelic"
+    },
+    {
+      "name": "Mixpanel",
+      "ats": "greenhouse",
+      "token": "mixpanel"
+    },
+    {
+      "name": "Scaleai",
+      "ats": "greenhouse",
+      "token": "scaleai"
+    },
+    {
+      "name": "Betterment",
+      "ats": "greenhouse",
+      "token": "betterment"
+    },
+    {
+      "name": "Carta",
+      "ats": "greenhouse",
+      "token": "carta"
+    },
+    {
+      "name": "Checkr",
+      "ats": "greenhouse",
+      "token": "checkr"
+    },
+    {
+      "name": "Lattice",
+      "ats": "greenhouse",
+      "token": "lattice"
+    },
+    {
+      "name": "Verkada",
+      "ats": "greenhouse",
+      "token": "verkada"
+    },
+    {
+      "name": "Nuro",
+      "ats": "greenhouse",
+      "token": "nuro"
+    },
+    {
+      "name": "whoop",
+      "ats": "lever",
+      "token": "whoop"
+    },
+    {
+      "name": "veeva",
+      "ats": "lever",
+      "token": "veeva"
+    },
+    {
+      "name": "hive",
+      "ats": "lever",
+      "token": "hive"
+    },
+    {
+      "name": "filevine",
+      "ats": "lever",
+      "token": "filevine"
+    },
+    {
+      "name": "everbridge",
+      "ats": "lever",
+      "token": "everbridge"
+    },
+    {
+      "name": "arrivelogistics",
+      "ats": "lever",
+      "token": "arrivelogistics"
+    },
+    {
+      "name": "prosper",
+      "ats": "lever",
+      "token": "prosper"
+    },
+    {
+      "name": "emburse",
+      "ats": "lever",
+      "token": "emburse"
+    },
+    {
+      "name": "gravie",
+      "ats": "lever",
+      "token": "gravie"
+    },
+    {
+      "name": "voltalabs",
+      "ats": "lever",
+      "token": "voltalabs"
+    },
+    {
+      "name": "foodsmart",
+      "ats": "lever",
+      "token": "foodsmart"
+    },
+    {
+      "name": "articulate",
+      "ats": "lever",
+      "token": "articulate"
+    },
+    {
+      "name": "hhaexchange",
+      "ats": "lever",
+      "token": "hhaexchange"
+    },
+    {
+      "name": "lumafield",
+      "ats": "lever",
+      "token": "lumafield"
+    },
+    {
+      "name": "kubra",
+      "ats": "lever",
+      "token": "kubra"
+    },
+    {
+      "name": "celaralabs",
+      "ats": "lever",
+      "token": "celaralabs"
+    },
+    {
+      "name": "vailsys",
+      "ats": "lever",
+      "token": "vailsys"
+    },
+    {
+      "name": "revealtech",
+      "ats": "lever",
+      "token": "revealtech"
+    },
+    {
+      "name": "inductivehealth",
+      "ats": "lever",
+      "token": "inductivehealth"
+    },
+    {
+      "name": "jobgether",
+      "ats": "lever",
+      "token": "jobgether"
+    },
+    {
+      "name": "field-ai",
+      "ats": "lever",
+      "token": "field-ai"
+    },
+    {
+      "name": "MachinaLabs",
+      "ats": "lever",
+      "token": "MachinaLabs"
+    },
+    {
+      "name": "sphere-laboratories",
+      "ats": "lever",
+      "token": "sphere-laboratories"
+    },
+    {
+      "name": "openai",
+      "ats": "ashby",
+      "token": "openai"
+    },
+    {
+      "name": "notion",
+      "ats": "ashby",
+      "token": "notion"
+    },
+    {
+      "name": "cohere",
+      "ats": "ashby",
+      "token": "cohere"
+    },
+    {
+      "name": "quora",
+      "ats": "ashby",
+      "token": "quora"
+    },
+    {
+      "name": "ramp",
+      "ats": "ashby",
+      "token": "ramp"
+    },
+    {
+      "name": "linear",
+      "ats": "ashby",
+      "token": "linear"
+    },
+    {
+      "name": "polymarket",
+      "ats": "ashby",
+      "token": "polymarket"
+    },
+    {
+      "name": "socure",
+      "ats": "ashby",
+      "token": "socure"
+    },
+    {
+      "name": "commure",
+      "ats": "ashby",
+      "token": "commure"
+    },
+    {
+      "name": "scribe",
+      "ats": "ashby",
+      "token": "scribe"
+    },
+    {
+      "name": "hopper",
+      "ats": "ashby",
+      "token": "hopper"
+    },
+    {
+      "name": "deposco",
+      "ats": "ashby",
+      "token": "deposco"
+    },
+    {
+      "name": "junipersquare",
+      "ats": "ashby",
+      "token": "junipersquare"
+    },
+    {
+      "name": "mandolin",
+      "ats": "ashby",
+      "token": "mandolin"
+    },
+    {
+      "name": "radar",
+      "ats": "ashby",
+      "token": "radar"
+    },
+    {
+      "name": "equip",
+      "ats": "ashby",
+      "token": "equip"
+    },
+    {
+      "name": "langchain",
+      "ats": "ashby",
+      "token": "langchain"
+    },
+    {
+      "name": "phantom",
+      "ats": "ashby",
+      "token": "phantom"
+    },
+    {
+      "name": "virtuous",
+      "ats": "ashby",
+      "token": "virtuous"
+    },
+    {
+      "name": "webAI",
+      "ats": "ashby",
+      "token": "webAI"
+    },
+    {
+      "name": "Distyl",
+      "ats": "ashby",
+      "token": "Distyl"
+    },
+    {
+      "name": "kira",
+      "ats": "ashby",
+      "token": "kira"
+    },
+    {
+      "name": "saris-ai",
+      "ats": "ashby",
+      "token": "saris-ai"
+    },
+    {
+      "name": "ellipsis-health",
+      "ats": "ashby",
+      "token": "ellipsis-health"
+    },
+    {
+      "name": "Abridge",
+      "ats": "ashby",
+      "token": "Abridge"
+    },
+    {
+      "name": "creatoriq",
+      "ats": "ashby",
+      "token": "creatoriq"
+    },
+    {
+      "name": "fortanix",
+      "ats": "workable",
+      "token": "fortanix"
+    },
+    {
+      "name": "curology",
+      "ats": "workable",
+      "token": "curology"
+    },
+    {
+      "name": "therapynotes",
+      "ats": "workable",
+      "token": "therapynotes"
+    },
+    {
+      "name": "trexquant",
+      "ats": "workable",
+      "token": "trexquant"
+    },
+    {
+      "name": "tp-link-usa-corp",
+      "ats": "workable",
+      "token": "tp-link-usa-corp"
+    },
+    {
+      "name": "northramp",
+      "ats": "workable",
+      "token": "northramp"
+    },
+    {
+      "name": "via-science",
+      "ats": "workable",
+      "token": "via-science"
+    },
+    {
+      "name": "claritasrx",
+      "ats": "workable",
+      "token": "claritasrx"
+    },
+    {
+      "name": "faircom",
+      "ats": "workable",
+      "token": "faircom"
+    },
+    {
+      "name": "stanbridge",
+      "ats": "workable",
+      "token": "stanbridge"
+    },
+    {
+      "name": "itrs",
+      "ats": "workable",
+      "token": "itrs"
+    },
+    {
+      "name": "fastbreak-ai",
+      "ats": "workable",
+      "token": "fastbreak-ai"
+    }
+  ]
+}

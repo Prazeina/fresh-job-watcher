@@ -1,0 +1,41 @@
+name: Daily Fresh Roles
+
+on:
+  # Runs once a day. Cron is in UTC.
+  # "0 14 * * *" = 14:00 UTC ≈ 7am US Pacific (PDT) / 10am US Eastern (EDT).
+  # Change the time to your morning: https://crontab.guru
+  schedule:
+    - cron: "0 14 * * *"
+  # Lets you trigger a run manually from the Actions tab (great for testing).
+  workflow_dispatch: {}
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      # Persist the dedupe memory (seen.json) across runs.
+      # The key is unique per run, so restore-keys always pulls the most recent
+      # cache and a fresh one is saved at the end with this run's updated state.
+      - name: Restore seen-roles memory
+        uses: actions/cache@v4
+        with:
+          path: src/state/seen.json
+          key: seen-${{ github.run_id }}
+          restore-keys: |
+            seen-
+
+      - name: Run watcher
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: npm start
